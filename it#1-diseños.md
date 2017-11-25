@@ -15,7 +15,7 @@ Se hará una primera versión de la interfaz de la aplicación con el fin de con
 ![profile](https://user-images.githubusercontent.com/22213393/33230533-8c26760e-d1e5-11e7-8c41-b0bf79883241.png)
 ## 3. Login.
 ![login](https://user-images.githubusercontent.com/22213393/33230530-8bb941ec-d1e5-11e7-9ea2-d6f4e5bfa0e1.png)
-## 3. Nuevo Item a Reciclar.
+## 4. Nuevo Item a Reciclar.
 ![new item to recycle](https://user-images.githubusercontent.com/22213393/33230532-8c075c7e-d1e5-11e7-8ef6-3f884ec01d78.png)
-## 3. Mapa.
+## 5. Mapa.
 ![map](https://user-images.githubusercontent.com/22213393/33230531-8be3a270-d1e5-11e7-9af4-d2ab4d06ccef.png)
