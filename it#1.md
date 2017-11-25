@@ -17,9 +17,9 @@ La aplicación en una primera versión estable contará con las siguientes funci
 
 Una vez reconocido o conociendo el tipo de material, el sistema indicará el contenedor más cercano.
 
-## 2. Diseños:
+## 2. Diseño:
 
-[Diseños](https://github.com/bertus193/reciclaWeb/wiki/it%231-diseños)
+[Diseño](https://github.com/bertus193/reciclaWeb/wiki/it%231-diseños)
 
 ## 3. Diagrama de clases.
 
