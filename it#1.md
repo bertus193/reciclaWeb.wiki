@@ -19,6 +19,8 @@ Una vez reconocido o conociendo el tipo de material, el sistema indicará el con
 
 ## 2. Diseños:
 
-
+[Diseños](https://github.com/bertus193/reciclaWeb/wiki/it%231-diseños)
 
 ## 3. Diagrama de clases.
+
+[Diagrama de Clases](https://github.com/bertus193/reciclaWeb/wiki/it%231-DiagramaClases)
