@@ -38,5 +38,5 @@ heroku create reciclaweb-client --remote reciclaweb-client
 heroku ps:scale web=1 --remote reciclaweb-client
 git push reciclaweb-client master
 -> git subtree push --prefix reciclaClient reciclaweb-client master
--> git push reciclaweb-client `git subtree split --prefix recicla client master`:master --force
+-> git push reciclaweb-client `git subtree split --prefix reciclaClient master`:master --force
 ```
