@@ -1,1 +1,3 @@
-as
+Iteraciones:
+
+- Primera iteración
