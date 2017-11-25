@@ -18,5 +18,5 @@ $ git remote set-url heroku https://git.heroku.com/nombre-rama.git
 Redeploy Heroku:
 ```
 $ git commit --amend -C HEAD
-$ git push heroku:master -f
+$ git push heroku `git subtree split --prefix reciclaServer master`:master --force
 ```
