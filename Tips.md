@@ -1,22 +1,41 @@
-Tips
+Heroku
 ================
 
-# Heroku
-Para la ejecución se utilizará `Heroku`, para arrancar el servidor se ejecutará:
+- Rama heroku-BackEnd:
+```
+$ heroku create reciclaweb-server --remote reciclaweb-server
+$ heroku ps:scale api=1 --remote reciclaweb-server
+$ git push reciclaweb-server master
+-> $ git subtree push --prefix reciclaServer reciclaweb-server master
+-> $ git push reciclaweb-server `git subtree split --prefix reciclaServer master`:master --force
+```
+
+- Rama heroku-FrontEnd:
+
+Para utilizar Heroku, puesto que no se puede ejecutar directamente `ionic` se ha decidido utilizar un subproyecto llamado `reciclaClient-heroku` basado en `node express`, para ello se ha configurado el proyecto `reciclaClient` para generar los ficheros en la carpeta www de dicho directorio mediante la siguiente configuración:
 
 ```
-$ heroku create
+//package.json (./reciclaClient)
+[...]
+"config": {
+    "ionic_www_dir": "../reciclaClient-heroku/www"
+  }
+[...]
+```
+
+Por tanto se ha tenido que añadir una regla de excepción en el .gitignore de este nuevo directorio `!www/`
+
+Para crear la nueva rama y desplegar:
+```
+$ heroku create reciclaweb-client --remote reciclaweb-client
+$ heroku ps:scale web=1 --remote reciclaweb-client
+$ git push reciclaweb-client master
+-> $ git subtree push --prefix reciclaClient-heroku reciclaweb-client master
+-> $ git push reciclaweb-client `git subtree split --prefix reciclaClient-heroku master`:master --force
+```
+
+Además será necesario configurar los buildpack:
+```
 $ heroku buildpacks:set heroku/java
-$ git subtree push --prefix reciclaServer heroku master
-```
-
-Para cambiar la rama:
-```
-$ git remote set-url heroku https://git.heroku.com/nombre-rama.git
-```
-
-Redeploy Heroku:
-```
-$ git commit --amend -C HEAD
-$ git push heroku `git subtree split --prefix reciclaServer master`:master --force
+$ heroku buildpacks:add --index 1 heroku/nodejs --app reciclaweb-client
 ```
