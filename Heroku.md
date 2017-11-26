@@ -1,3 +1,6 @@
+![heroku-logo](https://user-images.githubusercontent.com/22213393/33238648-1e6c7d68-d292-11e7-922f-e18acad95c4b.png)
+
+
 Se ha decidido utilizar Heroku para poseer una versión en la nube siempre disponible.
 
 - Rama heroku-BackEnd:
