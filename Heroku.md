@@ -3,7 +3,7 @@
 
 Se ha decidido utilizar Heroku para poseer una versión en la nube siempre disponible.
 
-## 1. Rama heroku-BackEnd:
+## 1. Rama heroku-BackEnd.
 ```
 $ heroku create reciclaweb-server --remote reciclaweb-server
 $ heroku ps:scale api=1 --remote reciclaweb-server
@@ -12,7 +12,7 @@ $ git push reciclaweb-server master
 -> $ git push reciclaweb-server `git subtree split --prefix reciclaServer master`:master --force
 ```
 
-## 2. Rama heroku-FrontEnd:
+## 2. Rama heroku-FrontEnd.
 
 Para utilizar Heroku, puesto que no se puede ejecutar directamente `ionic` se ha decidido utilizar un subproyecto llamado `reciclaClient-heroku` basado en `node express`, para ello se ha configurado el proyecto `reciclaClient` para generar los ficheros en la carpeta www de dicho directorio mediante la siguiente configuración:
 
@@ -36,13 +36,15 @@ $ git push reciclaweb-client master
 -> $ git push reciclaweb-client `git subtree split --prefix reciclaClient-heroku master`:master --force
 ```
 
-Además será necesario configurar los buildpack:
+## 3. Configurar Buildpack.
+
+Heroku a veces no detecta el tipo de proyecto, por tanto, se debe de indicar el tipo de buildpack que se utilizará para ambos proyectos:
 ```
 $ heroku buildpacks:set heroku/java
 $ heroku buildpacks:add --index 1 heroku/nodejs --app reciclaweb-client
 ```
 
-## 3. Resetear
+## 4. Resetear.
 ```
 $ heroku restart --app reciclaweb-server
 $ heroku restart --app reciclaweb-client
