@@ -1,6 +1,8 @@
 Heroku
 ================
 
+Se ha decidido utilizar Heroku para poseer una versión en la nube siempre disponible.
+
 - Rama heroku-BackEnd:
 ```
 $ heroku create reciclaweb-server --remote reciclaweb-server
