@@ -1,5 +1,7 @@
 Para la base de datos se ha optado por utilizar la base de datos Heroku.PostgreSQL proporcionada por Heroku.
 
+Spring proporciona una [guía](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/)donde explica todas sus posibles variantes.
+
 ## Acceso a la base de datos
 
 ```
