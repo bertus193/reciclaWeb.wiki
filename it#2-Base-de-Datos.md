@@ -1,6 +1,6 @@
 Para la base de datos se ha optado por utilizar la base de datos Heroku.PostgreSQL proporcionada por Heroku.
 
-Spring proporciona una [guía](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/)donde explica todas sus posibles variantes.
+Spring proporciona una [guía](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/) donde explica todas sus posibles variantes.
 
 ## Acceso a la base de datos
 
@@ -21,5 +21,4 @@ Para implementar los métodos de acceso a la base de datos se ha optado por util
 
 Para ello se creará en la capa `DAO` una interfaz que apunte a la entidad que se desee de `models` realizando un extends de `CrudRepository` y añadiendo los métodos que se deseen implementar.
 
-Además se podrán crear métodos con sentencias más complejas mediante `JPARepository` indicando en la Query los parámetros necesarios.
-
+Además se podrán crear métodos con sentencias más complejas mediante `Query` de `JPA` indicando en la Query los parámetros necesarios.
