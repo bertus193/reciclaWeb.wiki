@@ -25,6 +25,8 @@ Para utilizar Heroku, puesto que no se puede ejecutar directamente `ionic` se ha
 [...]
 ```
 
+Ejecutando `ionic build`
+
 Por tanto se ha tenido que añadir una regla de excepción en el .gitignore de este nuevo directorio `!www/`
 
 Para crear la nueva rama y desplegar:
