@@ -26,6 +26,7 @@ $ ionic cordova platform add android
 
 Para su ejecución se utilizará el siguiente comando desde la carpeta `reciclaClient`:
 ```
+$ ionic build
 $ ionic cordova run android
 ```
 
