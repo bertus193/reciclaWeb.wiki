@@ -7,3 +7,25 @@ Para ello, como la carpeta generada `www` es generada en la carpeta `reciclaClie
 //Para mac:
 $ ln -s /complete-path/reciclaWeb/reciclaClient-heroku/www /complete-path/reciclaWeb/reciclaClient/www;
 ```
+
+## Configuración
+
+Una vez generado el enlace a la carpeta:
+1. Se instalará la librerería.
+2. Se asignará un APP_ID de facebook a la aplicación.
+3. Se añadirá la máquina virtual Android a cordova.
+
+```
+$ npm install --save @ionic-native/facebook
+$ ionic cordova plugin add cordova-plugin-facebook4 --variable APP_ID="yourappid" --variable APP_NAME="yourappname"
+$ ionic cordova platform add android
+
+```
+
+## Ejecución
+
+Para su ejecución se utilizará el siguiente comando desde la carpeta `reciclaClient`:
+```
+$ ionic cordova run android
+```
+
