@@ -1,6 +1,3 @@
-Iteración #1
-================
-
 1. [Descripción](#1-descripci%C3%B3n)
 2. [Diseño](#2-diseños)
 3. [Diagrama de clases](#3-diagrama-de-clases)
