@@ -1,6 +1,3 @@
-Puesta en Marcha
-=====================
-
 1. [Configuración](#1-configuración)
 2. [Arrancar el servidor](#2-arrancar-el-servidor)
 3. [Iniciar cliente.](#3-iniciar-cliente)
