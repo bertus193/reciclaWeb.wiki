@@ -7,8 +7,8 @@ Menú
 Iteraciones:
 
 - [Primera iteración](https://github.com/bertus193/reciclaWeb/wiki/Iteración-%231)
-  - [Diseño](https://github.com/bertus193/reciclaWeb/wiki/it%231-diseños)
-  - [Diagrama de Clases](https://github.com/bertus193/reciclaWeb/wiki/it%231-DiagramaClases)
+  - [Diseño de prototipado](https://github.com/bertus193/reciclaWeb/wiki/it%231-Diseño-Prototipado)
+  - [Diagrama de clases UML](https://github.com/bertus193/reciclaWeb/wiki/it%231-Diagrama-de-clases)
 
 - [Segunda iteración](https://github.com/bertus193/reciclaWeb/wiki/Iteración-%232)
   - [Base de Datos](https://github.com/bertus193/reciclaWeb/wiki/it%232-Base-de-Datos)
