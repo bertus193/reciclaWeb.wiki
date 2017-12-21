@@ -48,5 +48,5 @@ buildToolsVersion is not specified
 Para solucionarlo se deberá ejecutar el siguiente comando:
 
 ```
-$ export ANDROID_HOME="/Users/<yourUser>/Library/Android/sdk/"
+$ export ANDROID_HOME="/Users/yourUser/Library/Android/sdk/"
 ```
