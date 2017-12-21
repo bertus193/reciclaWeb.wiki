@@ -21,4 +21,4 @@ Mostrará un string de 18 caracteres que será el que se deberá utilizar.
 
 La URL de privacy se puede generar desde:
 
-[https://privacypolicies.com/p](https://privacypolicies.com/p)
+[https://privacypolicies.com/](https://privacypolicies.com/)
