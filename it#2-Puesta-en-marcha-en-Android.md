@@ -30,3 +30,9 @@ $ ionic build
 $ ionic cordova run android
 ```
 
+Para ejecutar en el móvil habrá que ponerlo en modo depuración USB y ejecutar:
+
+```
+$ adb devices
+$ ionic cordova run android --target=YourAdbDeviceID
+```
