@@ -36,3 +36,17 @@ Para ejecutar en el móvil habrá que ponerlo en modo depuración USB y ejecutar
 $ adb devices
 $ ionic cordova run android --target=YourAdbDeviceID
 ```
+
+## Posibles problemas
+
+A veces se pierde la dirección ANDROID_HOME, generando el siguiente error:
+
+```
+buildToolsVersion is not specified
+```
+
+Para solucionarlo se deberá ejecutar el siguiente comando:
+
+```
+$ export ANDROID_HOME="/Users/<yourUser>/Library/Android/sdk/"
+```
