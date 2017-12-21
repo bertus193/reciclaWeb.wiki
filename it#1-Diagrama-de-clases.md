@@ -1,6 +1,7 @@
 Se hará una primera versión de la interfaz de la aplicación con el fin de conocer la opinión del tipo de usuario que utilizará la aplicación.
 
-![screen shot 2017-12-21 at 20 57 38](https://user-images.githubusercontent.com/22213393/34272707-9f8d6994-e691-11e7-9e15-89c585ae2e93.png)
+<a href="https://user-images.githubusercontent.com/22213393/34272707-9f8d6994-e691-11e7-9e15-89c585ae2e93.png"
+target="_blank"><img src="https://user-images.githubusercontent.com/22213393/34272707-9f8d6994-e691-11e7-9e15-89c585ae2e93.png"/></a>
 
 ## Entidades
 
