@@ -13,3 +13,4 @@ Iteraciones:
 - [Segunda iteración](https://github.com/bertus193/reciclaWeb/wiki/Iteración-%232)
   - [Base de Datos](https://github.com/bertus193/reciclaWeb/wiki/it%232-Base-de-Datos)
   - [Puesta en marcha en Android](https://github.com/bertus193/reciclaWeb/wiki/it%232-Puesta-en-marcha-en-Android)
+  - [Integración con Facebook](https://github.com/bertus193/reciclaWeb/wiki/it%232-Integración-con-Facebook)
