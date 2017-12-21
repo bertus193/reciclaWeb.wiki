@@ -6,11 +6,11 @@ Una vez creada desde: `Settings -> Basic` se debe hacer click a `Add platform`
 
 Pedirá los siguientes campos:
 
-**Google Play Package Name**: Se obtiene desde el archivo config.xml del proyecto, ejemplo: `<widget id="io.ionic.reciclaClient" version="0.0.1"
+1. **Google Play Package Name**: Se obtiene desde el archivo config.xml del proyecto, ejemplo: `<widget id="io.ionic.reciclaClient" version="0.0.1"
 
-**Class Name**: El nombre de la clase que llama al método login: `HomePage`
+2. **Class Name**: El nombre de la clase que llama al método login: `HomePage`
 
-**Key Hashes**: Para este campo se deberá ejecutar el siguiente comando:
+3. **Key Hashes**: Para este campo se deberá ejecutar el siguiente comando:
 
 ```
 $ keytool -exportcert -alias androiddebugkey -keystor
