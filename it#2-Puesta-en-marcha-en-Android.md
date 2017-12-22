@@ -42,7 +42,7 @@ $ ionic cordova run android --target=YourAdbDeviceID
 A veces se pierde la dirección ANDROID_HOME, generando el siguiente error:
 
 ```
-buildToolsVersion is not specified
+java.lang.IllegalStateException: buildToolsVersion is not specified.
 ```
 
 Para solucionarlo se deberá ejecutar el siguiente comando:
