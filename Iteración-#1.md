@@ -8,12 +8,6 @@ En esta iteración se definirá:
  - Posibles vistas de la aplicación.
  - Diseño del diagrama de clases de la versión 1.0.0.
 
-La aplicación en una primera versión estable contará con las siguientes funcionalidades:
- - Subir foto de objeto e indicarte:
- - Si **no** lo reconoce: Además habrá que indicar el tipo de material.
-
-Una vez reconocido o conociendo el tipo de material, el sistema indicará el contenedor más cercano.
-
 ## 2. Diseño.
 
 [Diseño](https://github.com/bertus193/reciclaWeb/wiki/it%231-diseños)
