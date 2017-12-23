@@ -15,3 +15,5 @@ Iteraciones:
   - [Puesta en marcha en Android](https://github.com/bertus193/reciclaWeb/wiki/it%232-Puesta-en-marcha-en-Android)
   - [Integración con Facebook](https://github.com/bertus193/reciclaWeb/wiki/it%232-Integración-con-Facebook)
   - [Sesión mediante Storage](https://github.com/bertus193/reciclaWeb/wiki/it%232-Sesión-mediante-Storage)
+
+- [Tercera iteración](https://github.com/bertus193/reciclaWeb/wiki/Iteración-%233)
