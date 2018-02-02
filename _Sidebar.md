@@ -17,3 +17,5 @@ Iteraciones:
   - [Sesión mediante Storage](https://github.com/bertus193/reciclaWeb/wiki/it%232-Sesión-mediante-Storage)
 
 * [Tercera iteración](https://github.com/bertus193/reciclaWeb/wiki/Iteración-%233)
+  - Acceso a cámara de fotos.
+  - Subida de imagenes mediante FTP.
