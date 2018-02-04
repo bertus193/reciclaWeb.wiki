@@ -6,7 +6,7 @@
 
 ## 1. Descripción.
 
-En esta iteración se definirán los siguientes apartados:
+En esta tarea se definirá los siguientes apartados:
  - Conexión con la base de datos.
  - Ejecución de la aplicación en Android.
  - Integración con Facebook.
