@@ -4,7 +4,7 @@
 
 ## 1. Descripción.
 
-En esta iteración se definirá:
+En esta tarea se definirá:
  - Posibles vistas de la aplicación.
  - Diseño del diagrama de clases de la versión 1.0.0.
 
