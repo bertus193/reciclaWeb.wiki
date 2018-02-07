@@ -1,4 +1,4 @@
 Para obtener la ubicación del usuario se ha optado por utilizar por las siguientes librerías:
 
-- [Location Accuracy](https://ionicframework.com/docs/native/location-accuracy/) para pedir los permisos necesarios para obtener la ubicación.
-- [Geolocation](https://ionicframework.com/docs/native/geolocation/) para la obtención de las coordenadas en las cuáles se encuentra el usuario.
+- https://ionicframework.com/docs/native/location-accuracy/[Location Accuracy]: para pedir los permisos necesarios para obtener la ubicación.
+- https://ionicframework.com/docs/native/geolocation/[Geolocation]: para la obtención de las coordenadas en las cuáles se encuentra el usuario.
