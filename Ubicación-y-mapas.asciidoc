@@ -14,3 +14,5 @@ Para ello, se incluirá en `index.html` de `src` la siguiente línea:
 <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY"></script>
 ```
 
+- https://ionicframework.com/docs/native/launch-navigator/[Navigator]: Para navegar.
+
