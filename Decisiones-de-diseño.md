@@ -1,4 +1,4 @@
-1. Persistencia del modelado de datos.
+## 1. Persistencia del modelado de datos.
 
 En este apartado se ha optado por utilizar `Hibernate` puesto que ofrece las herramientas necesarias para una correcta interacción entre la base de datos y la lógica de negocio del backend. A la hora de enviar los datos, sin embargo, requiere ser enviado el objeto completo para todos sus atributos. 
 
