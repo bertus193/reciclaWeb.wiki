@@ -1,0 +1,1 @@
+$ ionic cordova plugin add com-badrit-base64
