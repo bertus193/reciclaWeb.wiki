@@ -16,3 +16,5 @@
 - Modo debug para poder utilizar la aplicación desde el navegador.
 - Control de tiempo para realizar cualquier tipo de consulta.
 - Actualización del usuario en caso de modificar el perfil de Facebook.
+- Almacenado de tokens generados en el inicio de sesión.
+- Seguridad backend mediante token de usuario.
