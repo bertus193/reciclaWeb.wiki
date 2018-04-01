@@ -1,6 +1,7 @@
 Menú
 
 - [Inicio](https://github.com/bertus193/reciclaWeb/wiki)
+- [Listado de funcionalidades](https://github.com/bertus193/reciclaWeb/wiki/Listado-de-funcionalidades)
 - [Puesta en Marcha](https://github.com/bertus193/reciclaWeb/wiki/Puesta-en-marcha)
   - [Heroku](https://github.com/bertus193/reciclaWeb/wiki/Heroku)
 
