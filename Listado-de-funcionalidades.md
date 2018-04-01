@@ -1,0 +1,17 @@
+- Buscar punto de reciclaje más cercano por foto.
+- Buscar punto de reciclaje más cercano por foto de biblioteca.
+- Buscar punto de reciclaje más cercano por tipo de objeto.
+- Modificar tipo de objeto y búsqueda de punto de reciclaje más cercano.
+- Modificar nombre del reciclaje.
+- Guardar reciclaje.
+- Mostrar ruta en mapa.
+- Color de acuerdo al tipo de objeto.
+- Guardado de última ubicación utilizada.
+- En caso de no poder encontrar la ubicación utilizar la última utilizada.
+- Inicio de sesión por facebook.
+- Perfil.
+- Historial de reciclajes.
+- Control de errores mediante vistas o notificaciones.
+- Imágenes por defecto en caso de no encontrar la imagen.
+- Modo debug para poder utilizar la aplicación desde el navegador.
+- Control de tiempo para realizar cualquier tipo de consulta.
