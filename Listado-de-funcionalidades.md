@@ -3,8 +3,8 @@
 - Buscar punto de reciclaje más cercano por tipo de objeto.
 - Modificar tipo de objeto y búsqueda de punto de reciclaje más cercano.
 - Modificar nombre del reciclaje.
-- Guardar reciclaje.
-- Mostrar ruta en mapa.
+- Guardar reciclaje. 
+- Mostrar ruta en aplicación de mapas (Google Maps / Apple Maps), también disponible en versión web.
 - Color de acuerdo al tipo de objeto.
 - Guardado de última ubicación utilizada.
 - En caso de no poder encontrar la ubicación utilizar la última utilizada.
@@ -15,3 +15,4 @@
 - Imágenes por defecto en caso de no encontrar la imagen.
 - Modo debug para poder utilizar la aplicación desde el navegador.
 - Control de tiempo para realizar cualquier tipo de consulta.
+- Actualización del usuario en caso de modificar el perfil de Facebook.
