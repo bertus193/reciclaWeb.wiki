@@ -2,6 +2,7 @@
 - Buscar punto de reciclaje más cercano por foto de biblioteca.
 - Buscar punto de reciclaje más cercano por tipo de objeto.
 
+- Seleccionar qué parte de la foto se desea reciclar.
 - Modificar tipo de objeto y búsqueda de punto de reciclaje más cercano.
 - Modificar nombre del reciclaje.
 - Guardar reciclaje. 
