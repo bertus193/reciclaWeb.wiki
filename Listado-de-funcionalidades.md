@@ -2,6 +2,8 @@
 - Buscar punto de reciclaje más cercano por foto de biblioteca.
 - Buscar punto de reciclaje más cercano por tipo de objeto.
 
+***
+
 - Seleccionar qué parte de la foto se desea reciclar.
 - Modificar tipo de objeto y búsqueda de punto de reciclaje más cercano.
 - Modificar nombre del reciclaje.
@@ -9,19 +11,32 @@
 - Mostrar ruta en aplicación de mapas (Google Maps / Apple Maps), también disponible en versión web.
 - Color de acuerdo al tipo de objeto.
 
+***
+
 - Guardado de última ubicación utilizada.
 - En caso de no poder encontrar la ubicación utilizar la última utilizada.
 
-- Inicio de sesión por facebook.
+***
+
+- Inicio de sesión por Facebook.
+- Inicio de sesión por Instagram.
+- Inicio de sesión normal.
+- Registro.
 - Perfil.
 - Historial de reciclajes.
 
+***
+
 - Control de errores mediante vistas o notificaciones.
+- Control de igualdad en contraseña y su repetición en registro.
 - Imágenes por defecto en caso de no encontrar la imagen.
 - Modo debug para poder utilizar la aplicación desde el navegador.
 - Control de tiempo para realizar cualquier tipo de consulta.
+
+***
 
 - Actualización del usuario en caso de modificar el perfil de Facebook.
 - Almacenado de tokens generados en el inicio de sesión.
 - Scroll infinito (Hasta no encontrar más) en listas.
 - Seguridad backend mediante token de usuario.
+- Sistema de logs en el backend.
