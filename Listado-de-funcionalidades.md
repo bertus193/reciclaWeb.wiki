@@ -21,6 +21,7 @@
 - Inicio de sesión por Facebook.
 - Inicio de sesión por Instagram.
 - Inicio de sesión normal.
+- Inicio de sesión para debugear. `DEBUG_MODE: true`
 - Registro.
 - Perfil.
 - Historial de reciclajes.
@@ -30,7 +31,6 @@
 - Control de errores mediante vistas o notificaciones.
 - Control de igualdad en contraseña y su repetición en registro.
 - Imágenes por defecto en caso de no encontrar la imagen.
-- Modo debug para poder utilizar la aplicación desde el navegador.
 - Control de tiempo para realizar cualquier tipo de consulta.
 
 ***
