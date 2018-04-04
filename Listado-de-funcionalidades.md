@@ -24,6 +24,7 @@
 - Inicio de sesión para debugear. `DEBUG_MODE: true`
 - Registro.
 - Perfil.
+- Editar perfil.
 - Historial de reciclajes.
 
 ***
