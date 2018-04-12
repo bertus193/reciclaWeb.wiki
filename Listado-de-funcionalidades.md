@@ -39,5 +39,7 @@
 - Actualización del usuario en caso de modificar el perfil de Facebook.
 - Almacenado de tokens generados en el inicio de sesión.
 - Scroll infinito (Hasta no encontrar más) en listas.
+- Refrescar items al bajar lista desde el tope de la lista.
+- Scroll top al pulsar el icono en la pestaña actual.
 - Seguridad backend mediante token de usuario.
 - Sistema de logs en el backend.
