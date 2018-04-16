@@ -26,6 +26,7 @@
 - Perfil.
 - Editar perfil.
 - Historial de reciclajes.
+- Feed de noticias con los últimos reciclajes.
 
 ***
 
