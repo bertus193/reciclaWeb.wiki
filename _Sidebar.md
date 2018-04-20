@@ -21,3 +21,6 @@ Iteraciones:
   + [Tercera tarea](https://github.com/bertus193/reciclaWeb/wiki/Tarea-%233)
     - [Gestión subida de imágenes](https://github.com/bertus193/reciclaWeb/wiki/Gestión-subida-de-imágenes).
     - [Ubicación y mapas](https://github.com/bertus193/reciclaWeb/wiki/Ubicación-y-mapas)
+
+* [Iteración 2](https://github.com/bertus193/reciclaWeb/wiki/Iteración-2)
+* [Iteración 3](https://github.com/bertus193/reciclaWeb/wiki/Iteración-3)
