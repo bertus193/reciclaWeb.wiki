@@ -1,6 +1,7 @@
-- Buscar punto de reciclaje más cercano por foto.
-- Buscar punto de reciclaje más cercano por foto de biblioteca.
+- Buscar punto de reciclaje más cercano a partir de una foto.
+- Buscar punto de reciclaje más cercano partiendo de una foto de biblioteca.
 - Buscar punto de reciclaje más cercano por tipo de objeto.
+- Feed de noticias con los últimos reciclajes.
 
 ***
 
@@ -25,22 +26,21 @@
 - Registro.
 - Perfil.
 - Editar perfil.
-- Historial de reciclajes.
-- Feed de noticias con los últimos reciclajes.
+- Historial de reciclajes del usuario.
 
 ***
 
 - Control de errores mediante vistas o notificaciones.
-- Control de igualdad en contraseña y su repetición en registro.
+- Control de igualdad en contraseña en el registro.
 - Imágenes por defecto en caso de no encontrar la imagen.
-- Control de tiempo para realizar cualquier tipo de consulta.
+- Control de tiempo para realizar cualquier tipo de consulta (Base de datos o servidor de imágenes).
 
 ***
 
 - Actualización del usuario en caso de modificar el perfil de Facebook.
 - Almacenado de tokens generados en el inicio de sesión.
-- Scroll infinito (Hasta no encontrar más) en listas.
+- Scroll infinito (con control de final) en listas.
 - Refrescar items al bajar lista desde el tope de la lista.
-- Scroll top al pulsar el icono en la pestaña actual.
-- Seguridad backend mediante token de usuario.
+- Redirigir al inicio (arriba de la página) al pulsar el icono en la pestaña actual.
+- Seguridad backend mediante token de usuario para peticiones privadas.
 - Sistema de logs en el backend.
