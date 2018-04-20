@@ -3,16 +3,10 @@ Para obtener la ubicación del usuario se ha optado por utilizar por las siguien
 - https://ionicframework.com/docs/native/location-accuracy/[Location Accuracy]: para pedir los permisos necesarios para obtener la ubicación.
 - https://ionicframework.com/docs/native/geolocation/[Geolocation]: para la obtención de las coordenadas en las cuáles se encuentra el usuario.
 
-Una vez obtenido la ubicación se localizará en un mapa, en este caso de `Google Maps` al usuario en cuestión.
+Una vez obtenido la ubicación se localizará en un mapa, en este caso de `Google Maps` al usuario.
 
 Para ubicar al usuario en el mapa se hará uso de las librerías https://ionicframework.com/docs/native/google-maps/[Ionic Native].
 
-Sin embargo, Cordova no ha implementado todavía la herramienta para rutas `Directions-Service`, por ello, es necesario utilizar un script.
+La aplicación a partir de una foto indicará cuál es el punto de reciclaje más cercano en el mapa, mostrando dicho punto además del usuario.
 
-Para ello, se incluirá en `index.html` de `src` la siguiente línea:
-```
-<script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY"></script>
-```
-
-- https://ionicframework.com/docs/native/launch-navigator/[Navigator]: Para navegar.
-
+En caso de querer conocer la ruta más cercana a dicho punto, está la opción de abrir en Google Maps o Apple Maps, en dicha aplicación mostrará la ruta más corta dependiendo del transporte que se desee escoger.
