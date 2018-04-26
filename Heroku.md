@@ -7,8 +7,8 @@ Se ha decidido utilizar Heroku para poseer una versión en la nube siempre dispo
 ```
 $ heroku create reciclaweb-server --remote reciclaweb-server
 $ heroku ps:scale api=1 --remote reciclaweb-server
-$ git push reciclaweb-server master
--> $ git subtree push --prefix reciclaServer reciclaweb-server master
+$ git subtree push --prefix reciclaServer reciclaweb-server master
+-> $ git push reciclaweb-server master
 -> $ git push reciclaweb-server `git subtree split --prefix reciclaServer master`:master --force
 ```
 
@@ -33,8 +33,8 @@ Para crear la nueva rama y desplegar:
 ```
 $ heroku create reciclaweb-client --remote reciclaweb-client
 $ heroku ps:scale web=1 --remote reciclaweb-client
-$ git push reciclaweb-client master
--> $ git subtree push --prefix reciclaClient-heroku reciclaweb-client master
+$ git subtree push --prefix reciclaClient-heroku reciclaweb-client master
+-> $ git push reciclaweb-client master
 -> $ git push reciclaweb-client `git subtree split --prefix reciclaClient-heroku master`:master --force
 ```
 
@@ -42,9 +42,9 @@ $ git push reciclaweb-client master
 ```
 $ heroku create reciclaweb-admin --remote reciclaweb-admin
 $ heroku ps:scale admin=1 --remote reciclaweb-admin
-$ git push reciclaweb-admin master
--> $ git subtree push --prefix reciclaAdmin reciclaweb-admin master
--> $ git push reciclaweb-server `git subtree split --prefix reciclaAdmin master`:master --force
+$ git subtree push --prefix reciclaAdmin reciclaweb-admin master
+-> $ git push reciclaweb-admin master
+-> $ git push reciclaweb-admin `git subtree split --prefix reciclaAdmin master`:master --force
 ```
 ## 4. Configurar Buildpack.
 
