@@ -41,7 +41,7 @@ $ git push reciclaweb-client master
 ## 3. Rama heroku-Backend-Admin.
 ```
 $ heroku create reciclaweb-admin --remote reciclaweb-admin
-$ heroku ps:scale api=1 --remote reciclaweb-admin
+$ heroku ps:scale admin=1 --remote reciclaweb-admin
 $ git push reciclaweb-admin master
 -> $ git subtree push --prefix reciclaAdmin reciclaweb-admin master
 -> $ git push reciclaweb-server `git subtree split --prefix reciclaAdmin master`:master --force
