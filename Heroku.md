@@ -45,13 +45,14 @@ $ heroku ps:scale admin=1 --remote reciclaweb-admin
 $ git push reciclaweb-admin master
 -> $ git subtree push --prefix reciclaAdmin reciclaweb-admin master
 -> $ git push reciclaweb-server `git subtree split --prefix reciclaAdmin master`:master --force
-
+```
 ## 4. Configurar Buildpack.
 
 Heroku a veces no detecta el tipo de proyecto, por tanto, se debe de indicar el tipo de buildpack que se utilizará para ambos proyectos:
 ```
 $ heroku buildpacks:set heroku/java
 $ heroku buildpacks:add --index 1 heroku/nodejs --app reciclaweb-client
+$ heroku buildpacks:add --index 1 heroku/nodejs --app reciclaweb-admin
 ```
 
 ## 5. Resetear.
