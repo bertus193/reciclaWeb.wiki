@@ -27,6 +27,7 @@
 - Perfil.
 - Editar perfil.
 - Historial de reciclajes del usuario.
+- Añadir correo y contraseña a usuario social para poder iniciar sesión.
 
 ***
 
@@ -43,4 +44,5 @@
 - Refrescar items al bajar lista desde el tope de la lista.
 - Redirigir al inicio (arriba de la página) al pulsar el icono en la pestaña actual.
 - Seguridad backend mediante token de usuario para peticiones privadas.
+- Comprobación backend de contraseña anterior al actualizar usuario.
 - Sistema de logs en el backend.
