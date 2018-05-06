@@ -59,3 +59,10 @@ $ heroku restart --app reciclaweb-server
 $ heroku restart --app reciclaweb-client
 $ heroku restart --app reciclaweb-admin
 ```
+
+## 6. Resetear conexiones
+
+Dado el limite de 20 conexiones a la base de datos se deben resetear utilizando:
+```
+heroku pg:killall
+```
