@@ -61,7 +61,7 @@
 - Control de tiempo (timeout) para realizar cualquier tipo de consulta (Base de datos o servidor de imágenes).
 - Sistema de logs en la base de datos para errores o almacenar items no encontrados a partir de una foto.
 
-## Seguridad
+## Seguridad.
 
 - Token de usuario para consultas al servidor API Rest.
 - Regeneración y almacenado tanto en el servidor como cliente del token al guardar usuario y/o iniciar sesión.
