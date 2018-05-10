@@ -20,6 +20,7 @@
 - Reducir de una foto lo que el usuario quiera reciclar.
 - Guardado de última ubicación utilizada, en caso de no encontrar la ubicación utilizar esta última.
 - Tip del reciclaje aleatorio al cargar la vista.
+- Búsqueda de tipo de objeto a partir de imagen en formato base64.
     
 ###  Mapa del punto más cercano.
 
