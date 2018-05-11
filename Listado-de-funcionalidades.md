@@ -7,6 +7,7 @@
 - Ranking de usuarios.
 - Completa administración de la aplicación.
   * Diseño adaptado a la pantalla del dispositivo.
+  * Vistas adaptadas al backend.
 
 
 ## Vistas
