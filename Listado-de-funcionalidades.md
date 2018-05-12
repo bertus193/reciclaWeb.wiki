@@ -41,6 +41,8 @@
   * Guardado de foto de redes sociales en el servidor FTP.
 - Recuperar contraseña mediante correo electrónico.
   * Generación de códigos aleatorios cuya validez es de 24 horas.
+    - Los códigos son eliminados tras iniciar sesión.
+    - En caso de probar un código que ya dejado de ser válido es borrado de la base de datos.
 
 ###  Perfil.
 
