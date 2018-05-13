@@ -15,6 +15,9 @@
 - Scroll infinito (con control de final) en listas.
 - Refrescar items al bajar lista desde el tope de la lista.
 - Redirigir al inicio (arriba de la página) al pulsar el icono en la pestaña actual.
+- Eventos de usuario.
+  * Nuevo item (Inicio - historial - puntos).
+  * Cambiar de vista.
 
 ###  Reciclar.
 
