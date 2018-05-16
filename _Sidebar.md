@@ -7,9 +7,9 @@ Menú
 
 Iteraciones:
 
-* [Iteración 1](https://github.com/bertus193/reciclaWeb/wiki/Iteración-1)
-+ [Iteración 2](https://github.com/bertus193/reciclaWeb/wiki/Iteración-2)
-* [Iteración 3](https://github.com/bertus193/reciclaWeb/wiki/Iteración-3)
+- [Iteración 1](https://github.com/bertus193/reciclaWeb/wiki/Iteración-1)
+- [Iteración 2](https://github.com/bertus193/reciclaWeb/wiki/Iteración-2)
+- [Iteración 3](https://github.com/bertus193/reciclaWeb/wiki/Iteración-3)
 
 Tareas:
 
