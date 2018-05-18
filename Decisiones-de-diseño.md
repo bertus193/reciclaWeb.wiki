@@ -1,6 +1,6 @@
 ## 1. Persistencia del modelado de datos.
 
-En este apartado se ha optado por utilizar `Hibernate` puesto que ofrece las herramientas necesarias para una correcta interacción entre la base de datos y la lógica de negocio del backend. A la hora de enviar los datos, sin embargo, requiere ser enviado el objeto completo para todos sus atributos. 
+En este apartado se ha optado por utilizar `JPA` puesto que ofrece las herramientas necesarias para una correcta interacción entre la base de datos y la lógica de negocio del backend. A la hora de enviar los datos, sin embargo, requiere ser enviado el objeto completo para todos sus atributos. 
 
 Esto puede ser un problema si se posee objetos complejos ya que se requiere pasar como parámetro todos los objetos que contenga y no simplemente sus referencias.
 
