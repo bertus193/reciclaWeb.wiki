@@ -9,5 +9,3 @@ $ ionic cordova plugin add cordova-sqlite-storage
 Todo lo referente a las llamadas a esta librería se realiza en un `provider` llamado `SessionProvider`.
 
 La llamada al get del token se realizará desde el constructor al arrancar la aplicación para saber si existe ya algún valor en la base de datos. Tras esto, se comprobará con la base de datos del servidor y si coincide, se iniciará sesión automáticamente.
-
-To-do servidor
