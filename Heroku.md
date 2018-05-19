@@ -66,3 +66,10 @@ Dado el limite de 20 conexiones a la base de datos se deben resetear utilizando:
 ```
 heroku pg:killall
 ```
+
+## 7. Guardar backup base de datos
+```
+$ heroku pg:backups:capture --remote reciclaweb-server
+$ heroku pg:backups:download --remote reciclaweb-server
+$ pg_restore --schema-only -f reciclaweb.sql latest.dump
+```
