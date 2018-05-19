@@ -1,6 +1,7 @@
 ## Diagrama final
 
-![screen shot 2018-05-19 at 11 29 42](https://user-images.githubusercontent.com/22213393/40267420-44217cfe-5b5c-11e8-985a-1343fba0e869.png)
+<a href="https://user-images.githubusercontent.com/22213393/40267420-44217cfe-5b5c-11e8-985a-1343fba0e869.png"
+target="_blank"><img src="https://user-images.githubusercontent.com/22213393/40267420-44217cfe-5b5c-11e8-985a-1343fba0e869.png"/></a>
 
 
 ## Historial
