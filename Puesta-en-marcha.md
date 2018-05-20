@@ -1,13 +1,7 @@
-1. [Configuración](#1-configuración)
-2. [Arrancar el servidor](#2-arrancar-el-servidor)
-3. [Iniciar cliente.](#3-iniciar-cliente)
-4. [Ejemplo de funcionamiento](#4-ejemplo-de-funcionamiento)
-
 Para la puesta en marcha se necesitará:
 
 ##  1. Configuración
 
-### Base de datos:
 
 Se deben modificar los siguientes valores:
 ```
@@ -15,6 +9,11 @@ Se deben modificar los siguientes valores:
 spring.datasource.url = jdbc:postgresql://host:5432/database
 spring.datasource.username
 spring.datasource.password
+```
+
+En el cliente se deberá modificar el archivo de configuración:
+```
+/reciclaClient/src/app/app-config.ts
 ```
 
 ##  2. Arrancar el servidor.
