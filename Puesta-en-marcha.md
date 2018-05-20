@@ -31,7 +31,3 @@ $ mvn spring-boot:run
 $ cd reciclaClient/
 $ ionic serve --lab
 ```
-
-## 4. Ejemplo de funcionamiento.
-
-To-Do
