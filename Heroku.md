@@ -35,7 +35,7 @@ $ heroku create reciclaweb-client --remote reciclaweb-client
 $ heroku ps:scale web=1 --remote reciclaweb-client
 $ git push reciclaweb-client master
 -> $ git subtree push --prefix reciclaClient-heroku reciclaweb-client master
--> $ git push reciclaweb-client `git subtree split --prefixreciclaClient-heroku heroku`:master --force
+-> $ git push reciclaweb-client `git subtree split --prefix reciclaClient-heroku heroku`:master --force
 ```
 
 ## 3. Rama heroku-Backend-Admin.
