@@ -16,6 +16,14 @@ En el cliente se deberá modificar el archivo de configuración:
 /reciclaClient/src/app/app-config.ts
 ```
 
+Además de asignar un API Key correcto:
+```
+//File: /reciclaWeb/reciclaClient/package.json
+"cordova-plugin-googlemaps": {
+        "API_KEY_FOR_ANDROID": "API_KEY",
+        "API_KEY_FOR_IOS": "API_KEY",
+```
+
 ##  2. Arrancar el servidor.
 
 Para arrancar el servidor es necesario ejecutar `AmbuPlannerController`
