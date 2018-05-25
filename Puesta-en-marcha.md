@@ -18,10 +18,7 @@ En el cliente se deberá modificar el archivo de configuración:
 
 Además de asignar un API Key correcto:
 ```
-//File: /reciclaWeb/reciclaClient/package.json
-"cordova-plugin-googlemaps": {
-        "API_KEY_FOR_ANDROID": "API_KEY",
-        "API_KEY_FOR_IOS": "API_KEY",
+ionic cordova plugin add cordova-plugin-googlemaps --variable API_KEY_FOR_ANDROID="YOUR_ANDROID_API_KEY_IS_HERE" --variable API_KEY_FOR_IOS="YOUR_IOS_API_KEY_IS_HERE"
 ```
 
 ##  2. Arrancar el servidor.
