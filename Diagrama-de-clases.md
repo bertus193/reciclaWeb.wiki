@@ -4,7 +4,7 @@
 target="_blank"><img src="https://user-images.githubusercontent.com/22213393/40271424-69332b1e-5b9d-11e8-9a39-2c3eb6044445.png"/></a>
 
 
-## Historial
+## Versión inicial
 
 Se hará una primera versión de la interfaz de la aplicación con el fin de conocer la opinión del tipo de usuario que utilizará la aplicación.
 
