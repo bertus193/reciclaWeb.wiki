@@ -38,11 +38,11 @@ $ git push reciclaweb-client master
 -> $ git push reciclaweb-client `git subtree split --prefix reciclaClient-heroku heroku`:master --force
 ```
 
-## 3. Rama heroku-Backend-Admin.
+## 3. Rama heroku-FrontEnd-Admin.
 ```
 $ heroku create reciclaweb-admin --remote reciclaweb-admin
 -> $ git subtree push --prefix reciclaAdmin reciclaweb-admin master
--> $ git push reciclaweb-admin `git subtree split --prefix reciclaAdmin master`:master --force
+-> $ git push reciclaweb-admin `git subtree split --prefix reciclaAdmin heroku`:master --force
 ```
 ## 4. Configurar Buildpack.
 
