@@ -2,7 +2,6 @@ Para la puesta en marcha se necesitará:
 
 ##  1. Configuración
 
-
 Se deben modificar los siguientes valores:
 ```
 //file: /reciclaServer/src/main/resources/application.properties
@@ -20,6 +19,9 @@ Además de asignar un API Key correcto:
 ```
 ionic cordova plugin add cordova-plugin-googlemaps --variable API_KEY_FOR_ANDROID="YOUR_ANDROID_API_KEY_IS_HERE" --variable API_KEY_FOR_IOS="YOUR_IOS_API_KEY_IS_HERE"
 ```
+
+Fichero de inicialización de la base de datos (PostgreSQL): 
+https://github.com/bertus193/reciclaWeb/blob/master/reciclaweb.sql
 
 ##  2. Arrancar el servidor.
 
