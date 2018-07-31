@@ -9,8 +9,6 @@ Principales características:
 - API REST.
 - Panel de administración.
 
-<p align="center"><b><a href="#">Documentación</a></p>
-
 ### ¿Por qué reciclaWeb / ReciclaUA?
 
 En el actual contexto mundial, la demanda creciente de recursos naturales obliga a las sociedades modernas a utilizarlos de modo natural y sostenible. La conocida regla de las 3R sobre los hábitos de consumo (Reducir, Reutilizar y Reciclar) deben ser promovida desde todos los ámbitos, incluido el universitario. 
